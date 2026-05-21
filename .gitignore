@@ -1,0 +1,17 @@
+# R files
+.RData
+.Rhistory
+.Rapp.history
+.Ruserdata
+
+# Temporary files
+.tmp/
+.DS_Store
+
+# Agent Instructions
+directives/
+execution/
+
+# Environment files
+.env
+credentials.json
